@@ -8,16 +8,6 @@ Arcade Vault: plataforma para jugar online y competir por la mayor cantidad de p
 
 Es una carpeta dentro de un repo de ejercicios del curso de Claude Code (Devtalles); este subproyecto tiene su propio git, `package.json` y toolchain.
 
-## Comandos
-
-```bash
-npm run dev     # servidor de desarrollo (http://localhost:3000)
-npm run build   # build de producción
-npm run start   # sirve el build
-npm run lint    # eslint (flat config, sin argumentos)
-npx tsc --noEmit  # chequeo de tipos
-```
-
 No hay suite de tests configurada.
 
 ## Next.js no estándar — leer antes de escribir código
@@ -31,3 +21,7 @@ Particularidades de `next.config.ts` que afectan cómo se escribe el código:
 - `experimental.agentFeedback: true`: habilita el bloque de feedback en `AGENTS.md`.
 
 Los layouts/páginas usan los tipos globales generados por Next (p. ej. `LayoutProps<"/">` en `app/layout.tsx`, sin importarlos); se generan en `.next/types`, así que corre `next dev` o `next build` si faltan.
+
+
+## Skills
+Usa siempre /frontend-design para diseñar la interfaz de usuario. 
